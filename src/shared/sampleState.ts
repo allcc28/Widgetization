@@ -29,7 +29,7 @@ export const sampleState: State = withDerived({
       params: { cls: "Cleric", power: 5, temperament: "loyal", gear: "standard" },
       derived: noStats,
       content: {
-        backstory: "Sela follows the party because she swore an oath to protect Mira.",
+        backstory: "Sela swore an oath to the dawn and keeps it, even when no one is watching.",
         abilities: ["Mend wounds", "Ward"],
       },
     },

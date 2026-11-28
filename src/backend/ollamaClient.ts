@@ -71,7 +71,7 @@ async function attempt(messages: ReturnType<typeof buildMessages>, ids: readonly
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        model: "qwen2.5:0.5b", messages, format: schemaFor(ids), stream: false,
+        model: "qwen2.5:3b", messages, format: schemaFor(ids), stream: false,
         options: { temperature: 0.2 },
       }),
       signal,
